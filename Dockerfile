@@ -1,16 +1,20 @@
 # syntax=docker/dockerfile:1.7
 ARG BASE_IMAGE=ghcr.io/n8n-io/n8n:2.50.12
 
+FROM ${BASE_IMAGE} AS base-ui
+RUN mkdir -p /tmp/export && cp -RL /usr/local/lib/node_modules/n8n/node_modules/n8n-editor-ui/dist /tmp/export/editor-ui-dist
+
 FROM node:24-bookworm-slim AS prepare
 WORKDIR /src
 COPY package.json upstream.json ./
 COPY scripts ./scripts
 COPY catalog ./catalog
 COPY locales ./locales
-RUN node scripts/build.mjs --out-dir /out
+COPY --from=base-ui /tmp/export/editor-ui-dist /src/base-editor-ui-dist
+RUN node scripts/build.mjs --from-dist /src/base-editor-ui-dist --out-dir /out
 
 FROM ${BASE_IMAGE}
-ARG SOURCE_URL=https://github.com/marod1m/n8n-zh
+ARG SOURCE_URL=https://github.com/MaroD1M/n8n-zh
 LABEL org.opencontainers.image.title="n8n 简体中文版"
 LABEL org.opencontainers.image.description="基于官方 n8n 镜像的第三方简体中文构建，非官方项目"
 LABEL org.opencontainers.image.source="${SOURCE_URL}"

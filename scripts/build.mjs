@@ -7,11 +7,12 @@ import { loadProjectConfig } from './lib/config.mjs';
 async function main() {
   const { flags } = parseCli();
   const outDir = resolveProjectPath(flags['out-dir'] ?? 'build');
+  const sourceDistDir = flags['from-dist'] ? path.resolve(flags['from-dist']) : undefined;
   const manifest = loadUpstream();
   const config = loadProjectConfig();
   const uiMemory = readLocaleFile('ui.json', {});
   const keyOverrides = readKeyOverrides();
-  const editor = await buildEditorUi({ manifest, outDir, uiMemory, keyOverrides });
+  const editor = await buildEditorUi({ manifest, outDir, uiMemory, keyOverrides, sourceDistDir });
   let nodes = { results: [] };
   if (config.includeNodeParams) {
     const nodesMemory = readLocaleFile('nodes.json', {});

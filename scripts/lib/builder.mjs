@@ -26,15 +26,18 @@ async function ensureExtracted({ name, version, label, manifest, entries }) {
   return extractRoot;
 }
 
-export async function buildEditorUi({ manifest, outDir, uiMemory, keyOverrides }) {
-  const extractRoot = await ensureExtracted({
-    name: 'n8n-editor-ui',
-    version: manifest.editorUiVersion,
-    label: 'editor-ui',
-    manifest,
-    entries: ['package/dist'],
-  });
-  const sourceDist = path.join(extractRoot, 'package', 'dist');
+export async function buildEditorUi({ manifest, outDir, uiMemory, keyOverrides, sourceDistDir }) {
+  let sourceDist = sourceDistDir;
+  if (!sourceDist) {
+    const extractRoot = await ensureExtracted({
+      name: 'n8n-editor-ui',
+      version: manifest.editorUiVersion,
+      label: 'editor-ui',
+      manifest,
+      entries: ['package/dist'],
+    });
+    sourceDist = path.join(extractRoot, 'package', 'dist');
+  }
   if (!exists(sourceDist)) throw new Error(`未找到 editor-ui dist: ${sourceDist}`);
   const distDir = path.join(outDir, 'editor-ui', 'dist');
   removeDir(distDir);
