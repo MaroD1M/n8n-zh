@@ -1,0 +1,19 @@
+services:
+  n8n-zh:
+    image: ${N8N_ZH_IMAGE:-ghcr.io/marod1m/n8n-zh:2.50.12}
+    container_name: n8n-zh
+    restart: unless-stopped
+    ports:
+      - "${N8N_PORT:-5678}:5678"
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      GENERIC_TIMEZONE: ${GENERIC_TIMEZONE:-Asia/Shanghai}
+      N8N_DEFAULT_LOCALE: ${N8N_DEFAULT_LOCALE:-zh-CN}
+      N8N_SECURE_COOKIE: ${N8N_SECURE_COOKIE:-false}
+      N8N_RUNNERS_ENABLED: "true"
+      N8N_DIAGNOSTICS_ENABLED: ${N8N_DIAGNOSTICS_ENABLED:-false}
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+volumes:
+  n8n_data:

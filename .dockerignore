@@ -1,0 +1,9 @@
+.git
+.cache
+build
+node_modules
+data
+n8n_data
+.env
+*.tgz
+dist/

@@ -1,0 +1,65 @@
+name: 手动增量翻译
+
+on:
+  workflow_dispatch:
+    inputs:
+      update_latest:
+        description: 先检查并升级到最新 n8n 版本
+        type: boolean
+        default: false
+      dry_run:
+        description: 只统计待翻译条目，不调用翻译接口
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  translate:
+    if: github.repository == 'marod1m/n8n-zh'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 升级上游版本
+        if: inputs.update_latest == true
+        run: node scripts/update-upstream.mjs --latest
+      - name: 同步英文目录
+        run: node scripts/sync-upstream.mjs
+      - name: 增量翻译
+        if: inputs.dry_run != true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_BASE: ${{ vars.OPENAI_API_BASE }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_BATCH_SIZE: ${{ vars.OPENAI_BATCH_SIZE || '30' }}
+          OPENAI_CONCURRENT: ${{ vars.OPENAI_CONCURRENT || '2' }}
+        run: node scripts/translate.mjs
+      - name: 严格检查翻译覆盖
+        if: inputs.dry_run != true
+        run: node scripts/check.mjs --strict
+      - name: 创建或更新翻译 PR
+        if: inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "没有需要提交的变更"
+            exit 0
+          fi
+          branch="i18n/auto-update"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add upstream.json catalog locales reports
+          git commit -m "chore: 同步上游并增量翻译"
+          git push --force origin "$branch"
+          if [ -z "$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')" ]; then
+            gh pr create --base main --head "$branch" --title "chore: 同步上游并增量翻译" --body "由增量翻译工作流自动生成，请检查新增译文后合并。"
+          fi
