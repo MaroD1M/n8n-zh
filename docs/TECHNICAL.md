@@ -117,7 +117,7 @@ build/node-params/
 └── langchain.json
 ```
 
-`Dockerfile` 通过 `base-ui` 阶段从官方基础镜像中复制该版本自带的 `n8n-editor-ui/dist`，在 `prepare` 阶段运行 `node scripts/build.mjs --from-dist ...` 注入中文后，再覆盖回官方镜像的 `node_modules` 对应位置；仅当节点参数文件存在时才覆盖节点类型缓存。最终镜像沿用官方镜像的运行用户、依赖和入口。本地无 Docker 环境时使用的离线镜像归档也采用相同方式直接补丁官方镜像自带的同一份 bundle。
+`Dockerfile` 通过 `base-ui` 阶段从官方基础镜像中复制该版本自带的 `n8n-editor-ui/dist`，在 `prepare` 阶段运行 `node scripts/build.mjs --from-dist ...` 注入中文后，再覆盖回官方镜像的 `node_modules` 对应位置；仅当节点参数文件存在时才覆盖节点类型缓存。最终镜像沿用官方镜像的运行用户、依赖和入口。
 
 ## 测试
 

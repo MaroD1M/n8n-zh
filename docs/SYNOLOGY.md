@@ -32,10 +32,6 @@
 | `N8N_SECURE_COOKIE` | `false` | 本地 HTTP 访问必须为 `false`。使用 HTTPS 反向代理时建议改为 `true`。 |
 | `N8N_DIAGNOSTICS_ENABLED` | `false` | 关闭诊断数据上报。 |
 
-## 方式零：导入本地离线镜像（无法拉取 ghcr.io 时）
-
-仓库 `dist/` 目录提供可直接导入的 `amd64` 与 `arm64` 镜像归档。先确认群晖架构，再通过 Container Manager 的“映像 → 新增 → 从文件添加”导入，或使用 `sudo docker load -i <文件>`。详细步骤与校验见 [LOCAL_IMAGE.md](LOCAL_IMAGE.md)。
-
 ## 方式二：SSH 命令行一键启动
 
 ```bash
