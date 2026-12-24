@@ -7,7 +7,7 @@ n8n_data
 .env
 *.tgz
 dist/
-.local-docs
+local
 .github
 tests
 reports
