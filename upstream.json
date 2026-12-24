@@ -1,9 +1,9 @@
 {
-  "n8nVersion": "2.50.12",
-  "editorUiVersion": "2.50.10",
-  "i18nVersion": "2.50.10",
-  "nodesBaseVersion": "2.50.12",
-  "langchainVersion": "2.50.12",
-  "baseImage": "ghcr.io/n8n-io/n8n:2.50.12",
+  "n8nVersion": "2.50.20",
+  "editorUiVersion": "2.50.15",
+  "i18nVersion": "2.50.15",
+  "nodesBaseVersion": "2.50.18",
+  "langchainVersion": "2.50.19",
+  "baseImage": "ghcr.io/n8n-io/n8n:2.50.20",
   "registry": "https://registry.npmjs.org"
 }

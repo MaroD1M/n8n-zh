@@ -1,0 +1,1964 @@
+{
+  "description": "本地化边界配置：genericNodeNames 中的通用节点名称允许翻译；其余节点 displayName 及 brandTerms 中的品牌/产品名保留原文；technicalTerms 属于技术标识，不应翻译。",
+  "technicalTerms": [
+    "API",
+    "HTTP",
+    "HTTPS",
+    "JSON",
+    "XML",
+    "HTML",
+    "URL",
+    "URI",
+    "OAuth",
+    "OAuth2",
+    "JWT",
+    "Token",
+    "Webhook",
+    "ID",
+    "UUID",
+    "MIME",
+    "Cron",
+    "IMAP",
+    "SMTP",
+    "SSH",
+    "FTP",
+    "SQL",
+    "GraphQL",
+    "Base64",
+    "UTF-8",
+    "YAML",
+    "CSV",
+    "PDF",
+    "SDK",
+    "CLI",
+    "MCP",
+    "REST",
+    "GraphQL",
+    "Markdown"
+  ],
+  "genericNodeNames": [
+    "manualTrigger",
+    "scheduleTrigger",
+    "webhook",
+    "httpRequest",
+    "code",
+    "set",
+    "if",
+    "switch",
+    "merge",
+    "splitInBatches",
+    "wait",
+    "filter",
+    "aggregate",
+    "itemLists",
+    "limit",
+    "sort",
+    "summarize",
+    "removeDuplicates",
+    "splitOut",
+    "compareDatasets",
+    "dateTime",
+    "executeWorkflow",
+    "executeWorkflowTrigger",
+    "errorTrigger",
+    "stickyNote",
+    "noOp",
+    "respondToWebhook",
+    "stopAndError",
+    "extractFromFile",
+    "convertToFile",
+    "readWriteFile",
+    "moveBinaryData",
+    "html",
+    "markdown",
+    "xml",
+    "cron",
+    "interval",
+    "emailSend",
+    "emailReadImap",
+    "executeCommand",
+    "ssh",
+    "ftp",
+    "compression",
+    "editImage",
+    "readPDF",
+    "rssFeedRead",
+    "rssFeedReadTrigger",
+    "form",
+    "formTrigger",
+    "function",
+    "functionItem",
+    "dataTable",
+    "evaluationTrigger",
+    "workflowTrigger",
+    "dynamicCredentialCheck",
+    "timeSaved",
+    "aiTransform",
+    "readBinaryFile",
+    "readBinaryFiles",
+    "writeBinaryFile",
+    "spreadsheetFile",
+    "simulate",
+    "simulateTrigger",
+    "localFileTrigger",
+    "n8nTrigger",
+    "messageAnAgent",
+    "htmlExtract",
+    "agent",
+    "agentTool",
+    "openAiAssistant",
+    "chainSummarization",
+    "chainLlm",
+    "chainRetrievalQa",
+    "sentimentAnalysis",
+    "informationExtractor",
+    "textClassifier",
+    "documentDefaultDataLoader",
+    "documentBinaryInputLoader",
+    "documentJsonInputLoader",
+    "documentGithubLoader",
+    "mcpClient",
+    "mcpClientTool",
+    "mcpRegistryClientTool",
+    "mcpTrigger",
+    "memoryBufferWindow",
+    "memoryManager",
+    "memoryChatRetriever",
+    "outputParserAutofixing",
+    "outputParserItemList",
+    "outputParserStructured",
+    "retrieverContextualCompression",
+    "retrieverVectorStore",
+    "retrieverWorkflow",
+    "textSplitterCharacterTextSplitter",
+    "textSplitterRecursiveCharacterTextSplitter",
+    "textSplitterTokenSplitter",
+    "toolCalculator",
+    "toolCode",
+    "toolHttpRequest",
+    "toolVectorStore",
+    "toolWorkflow",
+    "manualChatTrigger",
+    "chatTrigger",
+    "chat",
+    "vectorStoreInMemory",
+    "vectorStoreInMemoryInsert",
+    "vectorStoreInMemoryLoad",
+    "toolExecutor",
+    "modelSelector",
+    "guardrails",
+    "lmChatCustomEndpoint",
+    "embeddingsOpenAi",
+    "lmChatOpenAi",
+    "lmOpenAi"
+  ],
+  "brandTerms": [
+    {
+      "source": "Customer Datastore (n8n training)",
+      "variants": [
+        "Customer Datastore （n8n training）"
+      ]
+    },
+    {
+      "source": "Customer Messenger (n8n training)",
+      "variants": [
+        "客户信使（n8n 培训）"
+      ]
+    },
+    {
+      "source": "Embeddings Hugging Face Inference",
+      "variants": [
+        "嵌入贴面推理"
+      ]
+    },
+    {
+      "source": "Venafi TLS Protect Cloud Trigger",
+      "variants": [
+        "Venafi TLS Protect Cloud 触发器"
+      ]
+    },
+    {
+      "source": "Databricks Lakebase Chat Memory",
+      "variants": [
+        "Databricks Lakebase 聊天内存"
+      ]
+    },
+    {
+      "source": "Google Business Profile Trigger",
+      "variants": [
+        "Google 商家档案触发器"
+      ]
+    },
+    {
+      "source": "Google Cloud Realtime Database",
+      "variants": [
+        "谷歌云实时数据库"
+      ]
+    },
+    {
+      "source": "ChatHub Pinecone Vector Store",
+      "variants": [
+        "ChatHub松果向量存储"
+      ]
+    },
+    {
+      "source": "Google Cloud Natural Language",
+      "variants": [
+        "Google Cloud 自然语言"
+      ]
+    },
+    {
+      "source": "Venafi TLS Protect Datacenter",
+      "variants": [
+        "Venafi TLS Protect 数据中心"
+      ]
+    },
+    {
+      "source": "Azure AI Search Vector Store",
+      "variants": [
+        "Azure AI 搜索向量存储"
+      ]
+    },
+    {
+      "source": "Hugging Face Inference Model",
+      "variants": [
+        "拥抱面推理模型"
+      ]
+    },
+    {
+      "source": "Microsoft Excel (SharePoint)",
+      "variants": [
+        "Microsoft Excel（SharePoint）"
+      ]
+    },
+    {
+      "source": "Microsoft Foundry Chat Model",
+      "variants": [
+        "Microsoft Foundry 聊天模型"
+      ]
+    },
+    {
+      "source": "Microsoft Foundry Embeddings",
+      "variants": [
+        "Microsoft Foundry 嵌入"
+      ]
+    },
+    {
+      "source": "Microsoft SharePoint Trigger",
+      "variants": [
+        "Microsoft SharePoint 触发器"
+      ]
+    },
+    {
+      "source": "Oracle Database Vector Store",
+      "variants": [
+        "Oracle 数据库向量存储"
+      ]
+    },
+    {
+      "source": "Vercel AI Gateway Chat Model",
+      "variants": [
+        "Vercel AI 网关聊天模型"
+      ]
+    },
+    {
+      "source": "ChatHub Qdrant Vector Store",
+      "variants": [
+        "ChatHub Qdrant 向量存储"
+      ]
+    },
+    {
+      "source": "Microsoft Agent 365 Trigger",
+      "variants": [
+        "Microsoft Agent 365 触发器"
+      ]
+    },
+    {
+      "source": "Embeddings Oracle Database",
+      "variants": [
+        "嵌入 Oracle 数据库"
+      ]
+    },
+    {
+      "source": "Microsoft Excel (OneDrive)",
+      "variants": [
+        "Microsoft Excel（OneDrive）"
+      ]
+    },
+    {
+      "source": "Microsoft OneDrive Trigger",
+      "variants": [
+        "Microsoft OneDrive 触发器"
+      ]
+    },
+    {
+      "source": "MongoDB Atlas Vector Store",
+      "variants": [
+        "MongoDB Atlas 向量存储"
+      ]
+    },
+    {
+      "source": "NVIDIA Nemotron Chat Model",
+      "variants": [
+        "NVIDIA Nemotron 聊天模型"
+      ]
+    },
+    {
+      "source": "NVIDIA Nemotron Embeddings",
+      "variants": [
+        "NVIDIA Nemotron 嵌入"
+      ]
+    },
+    {
+      "source": "Acuity Scheduling Trigger",
+      "variants": [
+        "Acuity 调度触发器"
+      ]
+    },
+    {
+      "source": "Facebook Lead Ads Trigger",
+      "variants": [
+        "Facebook 潜伏广告触发"
+      ]
+    },
+    {
+      "source": "Microsoft Outlook Trigger",
+      "variants": [
+        "Microsoft Outlook 触发器"
+      ]
+    },
+    {
+      "source": "E2E Test Polling Trigger",
+      "variants": [
+        "端对端测试轮询触发器"
+      ]
+    },
+    {
+      "source": "Embeddings Google Gemini",
+      "variants": [
+        "嵌入 Google Gemini"
+      ]
+    },
+    {
+      "source": "Embeddings Google Vertex",
+      "variants": [
+        "嵌入 Google 顶点"
+      ]
+    },
+    {
+      "source": "Embeddings Mistral Cloud",
+      "variants": [
+        "嵌入密斯特拉尔云"
+      ]
+    },
+    {
+      "source": "Google Gemini Chat Model",
+      "variants": [
+        "Google Gemini 聊天模型"
+      ]
+    },
+    {
+      "source": "Google Vertex Chat Model",
+      "variants": [
+        "Google 顶点聊天模型"
+      ]
+    },
+    {
+      "source": "Mistral Cloud Chat Model",
+      "variants": [
+        "Mistral 云聊天模型"
+      ]
+    },
+    {
+      "source": "Moonshot Kimi Chat Model",
+      "variants": [
+        "Moonshot Kimi聊天模型"
+      ]
+    },
+    {
+      "source": "Zep Vector Store: Insert",
+      "variants": [
+        "Zep 向量存储：插入"
+      ]
+    },
+    {
+      "source": "AWS Certificate Manager",
+      "variants": [
+        "AWS 证书管理器"
+      ]
+    },
+    {
+      "source": "Databricks Vector Store",
+      "variants": [
+        "Databricks 向量存储"
+      ]
+    },
+    {
+      "source": "Google Business Profile",
+      "variants": [
+        "Google 商业个人资料"
+      ]
+    },
+    {
+      "source": "Google Calendar Trigger",
+      "variants": [
+        "Google 日历触发器"
+      ]
+    },
+    {
+      "source": "Microsoft Teams Trigger",
+      "variants": [
+        "Microsoft Teams 触发器"
+      ]
+    },
+    {
+      "source": "Postgres PGVector Store",
+      "variants": [
+        "Postgres PGVector 存储"
+      ]
+    },
+    {
+      "source": "SerpApi (Google Search)",
+      "variants": [
+        "SerpApi（谷歌搜索）"
+      ]
+    },
+    {
+      "source": "WhatsApp Business Cloud",
+      "variants": [
+        "WhatsApp 商务云"
+      ]
+    },
+    {
+      "source": "AWS Bedrock Chat Model",
+      "variants": [
+        "AWS Bedrock 聊天模型"
+      ]
+    },
+    {
+      "source": "ActiveCampaign Trigger",
+      "variants": [
+        "ActiveCampaign 触发器"
+      ]
+    },
+    {
+      "source": "ChatHub PGVector Store",
+      "variants": [
+        "ChatHub PGVector 存储"
+      ]
+    },
+    {
+      "source": "Embeddings AWS Bedrock",
+      "variants": [
+        "嵌入 AWS Bedrock"
+      ]
+    },
+    {
+      "source": "Google Workspace Admin",
+      "variants": [
+        "Google Workspace 管理员"
+      ]
+    },
+    {
+      "source": "Webex by Cisco Trigger",
+      "variants": [
+        "Webex by Cisco 触发器"
+      ]
+    },
+    {
+      "source": "Zep Vector Store: Load",
+      "variants": [
+        "Zep 向量存储：加载"
+      ]
+    },
+    {
+      "source": "Databricks Chat Model",
+      "variants": [
+        "Databricks 聊天模型"
+      ]
+    },
+    {
+      "source": "Embeddings Databricks",
+      "variants": [
+        "嵌入数据砖"
+      ]
+    },
+    {
+      "source": "Google Sheets Trigger",
+      "variants": [
+        "Google 表格触发器"
+      ]
+    },
+    {
+      "source": "Invoice Ninja Trigger",
+      "variants": [
+        "Invoice Ninja 触发器"
+      ]
+    },
+    {
+      "source": "OpenRouter Chat Model",
+      "variants": [
+        "OpenRouter 聊天模型"
+      ]
+    },
+    {
+      "source": "Pinecone Vector Store",
+      "variants": [
+        "松果向量存储"
+      ]
+    },
+    {
+      "source": "Qwen Cloud Chat Model",
+      "variants": [
+        "Qwen云聊天模型"
+      ]
+    },
+    {
+      "source": "Supabase Vector Store",
+      "variants": [
+        "Supabase 向量存储"
+      ]
+    },
+    {
+      "source": "Weaviate Vector Store",
+      "variants": [
+        "Weaviate 向量存储"
+      ]
+    },
+    {
+      "source": "Anthropic Chat Model",
+      "variants": [
+        "拟人聊天模型"
+      ]
+    },
+    {
+      "source": "Figma Trigger (Beta)",
+      "variants": [
+        "Figma 触发器（测试版）"
+      ]
+    },
+    {
+      "source": "Google Cloud Storage",
+      "variants": [
+        "谷歌云存储"
+      ]
+    },
+    {
+      "source": "Google Drive Trigger",
+      "variants": [
+        "Google 云端硬盘触发器"
+      ]
+    },
+    {
+      "source": "Postgres Chat Memory",
+      "variants": [
+        "Postgres 聊天记忆"
+      ]
+    },
+    {
+      "source": "SurveyMonkey Trigger",
+      "variants": [
+        "SurveyMonkey 触发器"
+      ]
+    },
+    {
+      "source": "X (Formerly Twitter)",
+      "variants": [
+        "X（前称 Twitter）"
+      ]
+    },
+    {
+      "source": "Chroma Vector Store",
+      "variants": [
+        "Chroma 向量存储"
+      ]
+    },
+    {
+      "source": "Customer.io Trigger",
+      "variants": [
+        "Customer.io 触发点"
+      ]
+    },
+    {
+      "source": "Databricks AI Agent",
+      "variants": [
+        "Databricks AI 智能体"
+      ]
+    },
+    {
+      "source": "DeepSeek Chat Model",
+      "variants": [
+        "DeepSeek 聊天模式"
+      ]
+    },
+    {
+      "source": "GetResponse Trigger",
+      "variants": [
+        "GetResponse 触发器"
+      ]
+    },
+    {
+      "source": "KoBoToolbox Trigger",
+      "variants": [
+        "KoBoToolbox 触发器"
+      ]
+    },
+    {
+      "source": "Lemonade Chat Model",
+      "variants": [
+        "柠檬水聊天模式"
+      ]
+    },
+    {
+      "source": "Milvus Vector Store",
+      "variants": [
+        "Milvus 向量存储"
+      ]
+    },
+    {
+      "source": "MongoDB Chat Memory",
+      "variants": [
+        "MongoDB 聊天内存"
+      ]
+    },
+    {
+      "source": "Qdrant Vector Store",
+      "variants": [
+        "Qdrant 向量存储"
+      ]
+    },
+    {
+      "source": "WooCommerce Trigger",
+      "variants": [
+        "WooCommerce 触发器"
+      ]
+    },
+    {
+      "source": "xAI Grok Chat Model",
+      "variants": [
+        "xAI Grok 聊天模型"
+      ]
+    },
+    {
+      "source": "ConvertKit Trigger",
+      "variants": [
+        "ConvertKit 触发器"
+      ]
+    },
+    {
+      "source": "Databricks Trigger",
+      "variants": [
+        "Databricks 触发器"
+      ]
+    },
+    {
+      "source": "Eventbrite Trigger",
+      "variants": [
+        "Eventbrite 触发器"
+      ]
+    },
+    {
+      "source": "Google Perspective",
+      "variants": [
+        "谷歌视角"
+      ]
+    },
+    {
+      "source": "Help Scout Trigger",
+      "variants": [
+        "Help Scout 触发器"
+      ]
+    },
+    {
+      "source": "MailerLite Trigger",
+      "variants": [
+        "MailerLite 触发器"
+      ]
+    },
+    {
+      "source": "MiniMax Chat Model",
+      "variants": [
+        "MiniMax 聊天模式"
+      ]
+    },
+    {
+      "source": "Redis Vector Store",
+      "variants": [
+        "Redis 向量存储"
+      ]
+    },
+    {
+      "source": "Salesforce Trigger",
+      "variants": [
+        "Salesforce 触发器"
+      ]
+    },
+    {
+      "source": "Autopilot Trigger",
+      "variants": [
+        "自动驾驶触发器"
+      ]
+    },
+    {
+      "source": "Bitbucket Trigger",
+      "variants": [
+        "Bitbucket 触发器"
+      ]
+    },
+    {
+      "source": "Chargebee Trigger",
+      "variants": [
+        "Chargebee 触发器"
+      ]
+    },
+    {
+      "source": "Cohere Chat Model",
+      "variants": [
+        "Cohere 聊天模式"
+      ]
+    },
+    {
+      "source": "Embeddings Cohere",
+      "variants": [
+        "嵌入 Cohere"
+      ]
+    },
+    {
+      "source": "Embeddings Ollama",
+      "variants": [
+        "嵌入奥利亚玛"
+      ]
+    },
+    {
+      "source": "Formstack Trigger",
+      "variants": [
+        "Formstack 触发器"
+      ]
+    },
+    {
+      "source": "LoneScale Trigger",
+      "variants": [
+        "LoneScale 触发器"
+      ]
+    },
+    {
+      "source": "Mailchimp Trigger",
+      "variants": [
+        "Mailchimp 触发器"
+      ]
+    },
+    {
+      "source": "Ollama Chat Model",
+      "variants": [
+        "Ollama 聊天模型"
+      ]
+    },
+    {
+      "source": "Pipedrive Trigger",
+      "variants": [
+        "管道驱动触发器"
+      ]
+    },
+    {
+      "source": "QuickBooks Online",
+      "variants": [
+        "QuickBooks 在线"
+      ]
+    },
+    {
+      "source": "Redis Chat Memory",
+      "variants": [
+        "Redis 聊天记忆"
+      ]
+    },
+    {
+      "source": "TheHive 5 Trigger",
+      "variants": [
+        "蜂巢5触发器"
+      ]
+    },
+    {
+      "source": "Affinity Trigger",
+      "variants": [
+        "亲和触发器"
+      ]
+    },
+    {
+      "source": "Airtable Trigger",
+      "variants": [
+        "Airtable 触发器"
+      ]
+    },
+    {
+      "source": "Calendly Trigger",
+      "variants": [
+        "Calendly 触发器"
+      ]
+    },
+    {
+      "source": "Clockify Trigger",
+      "variants": [
+        "Clockify 触发器"
+      ]
+    },
+    {
+      "source": "Currents Trigger",
+      "variants": [
+        "电流触发"
+      ]
+    },
+    {
+      "source": "Elastic Security",
+      "variants": [
+        "弹性安全"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Facebook Trigger",
+      "variants": [
+        "Facebook 触发器"
+      ]
+    },
+    {
+      "source": "Google Translate",
+      "variants": [
+        "谷歌翻译"
+      ]
+    },
+    {
+      "source": "Pinecone: Insert",
+      "variants": [
+        "松果：插入"
+      ]
+    },
+    {
+      "source": "Postgres Trigger",
+      "variants": [
+        "Postgres 触发器"
+      ]
+    },
+    {
+      "source": "Postmark Trigger",
+      "variants": [
+        "邮戳触发器"
+      ]
+    },
+    {
+      "source": "RabbitMQ Trigger",
+      "variants": [
+        "RabbitMQ 触发器"
+      ]
+    },
+    {
+      "source": "SeaTable Trigger",
+      "variants": [
+        "SeaTable 触发器"
+      ]
+    },
+    {
+      "source": "Supabase: Insert",
+      "variants": [
+        "Supabase：插入"
+      ]
+    },
+    {
+      "source": "Telegram Trigger",
+      "variants": [
+        "Telegram 触发器"
+      ]
+    },
+    {
+      "source": "Typeform Trigger",
+      "variants": [
+        "Typeform 触发器"
+      ]
+    },
+    {
+      "source": "WhatsApp Trigger",
+      "variants": [
+        "WhatsApp 触发器"
+      ]
+    },
+    {
+      "source": "Workable Trigger",
+      "variants": [
+        "可操作的触发器"
+      ]
+    },
+    {
+      "source": "Zep Vector Store",
+      "variants": [
+        "Zep 向量存储"
+      ]
+    },
+    {
+      "source": "AWS SNS Trigger",
+      "variants": [
+        "AWS SNS 触发器"
+      ]
+    },
+    {
+      "source": "Cal.com Trigger",
+      "variants": [
+        "Cal.com 触发器"
+      ]
+    },
+    {
+      "source": "ClickUp Trigger",
+      "variants": [
+        "ClickUp 触发器"
+      ]
+    },
+    {
+      "source": "Form.io Trigger",
+      "variants": [
+        "Form.io 触发点"
+      ]
+    },
+    {
+      "source": "Google Calendar",
+      "variants": [
+        "Google 日历",
+        "谷歌日历"
+      ]
+    },
+    {
+      "source": "Google Contacts",
+      "variants": [
+        "Google 联系人",
+        "谷歌联系人"
+      ]
+    },
+    {
+      "source": "Groq Chat Model",
+      "variants": [
+        "Groq 聊天模型"
+      ]
+    },
+    {
+      "source": "Gumroad Trigger",
+      "variants": [
+        "Gumroad 触发器"
+      ]
+    },
+    {
+      "source": "HubSpot Trigger",
+      "variants": [
+        "HubSpot 触发器"
+      ]
+    },
+    {
+      "source": "Jotform Trigger",
+      "variants": [
+        "Jotform 触发器"
+      ]
+    },
+    {
+      "source": "Lemlist Trigger",
+      "variants": [
+        "莱姆列表触发器"
+      ]
+    },
+    {
+      "source": "Mailjet Trigger",
+      "variants": [
+        "Mailjet 触发器"
+      ]
+    },
+    {
+      "source": "Microsoft To Do",
+      "variants": [
+        "Microsoft 待办事项"
+      ]
+    },
+    {
+      "source": "Netlify Trigger",
+      "variants": [
+        "Netlify 触发器"
+      ]
+    },
+    {
+      "source": "Onfleet Trigger",
+      "variants": [
+        "Onfleet 触发器"
+      ]
+    },
+    {
+      "source": "Oracle Database",
+      "variants": [
+        "Oracle 数据库"
+      ]
+    },
+    {
+      "source": "Pushcut Trigger",
+      "variants": [
+        "Pushcut触发器"
+      ]
+    },
+    {
+      "source": "Shopify Trigger",
+      "variants": [
+        "Shopify 触发器"
+      ]
+    },
+    {
+      "source": "TheHive Trigger",
+      "variants": [
+        "蜂巢触发器"
+      ]
+    },
+    {
+      "source": "Webflow Trigger",
+      "variants": [
+        "Webflow 触发器"
+      ]
+    },
+    {
+      "source": "Zendesk Trigger",
+      "variants": [
+        "Zendesk 触发器"
+      ]
+    },
+    {
+      "source": "Action Network",
+      "variants": [
+        "行动网络"
+      ]
+    },
+    {
+      "source": "Copper Trigger",
+      "variants": [
+        "铜触发器"
+      ]
+    },
+    {
+      "source": "Emelia Trigger",
+      "variants": [
+        "艾米莉亚·特里格"
+      ]
+    },
+    {
+      "source": "Execution Data",
+      "variants": [
+        "执行数据"
+      ]
+    },
+    {
+      "source": "GitLab Trigger",
+      "variants": [
+        "GitLab 触发器"
+      ]
+    },
+    {
+      "source": "Github Trigger",
+      "variants": [
+        "Github 触发器"
+      ]
+    },
+    {
+      "source": "Google Sheets ",
+      "variants": [
+        "Google 表格"
+      ]
+    },
+    {
+      "source": "Lemonade Model",
+      "variants": [
+        "柠檬水模型"
+      ]
+    },
+    {
+      "source": "Linear Trigger",
+      "variants": [
+        "线性触发器"
+      ]
+    },
+    {
+      "source": "Mautic Trigger",
+      "variants": [
+        "Mautic 触发器"
+      ]
+    },
+    {
+      "source": "Notion Trigger",
+      "variants": [
+        "Notion 触发器"
+      ]
+    },
+    {
+      "source": "One Simple API",
+      "variants": [
+        "一个简单的API"
+      ]
+    },
+    {
+      "source": "PayPal Trigger",
+      "variants": [
+        "PayPal 触发器"
+      ]
+    },
+    {
+      "source": "Pinecone: Load",
+      "variants": [
+        "松果：装载"
+      ]
+    },
+    {
+      "source": "Strava Trigger",
+      "variants": [
+        "Strava 触发器"
+      ]
+    },
+    {
+      "source": "Stripe Trigger",
+      "variants": [
+        "Stripe 触发器"
+      ]
+    },
+    {
+      "source": "Supabase: Load",
+      "variants": [
+        "Supabase：加载"
+      ]
+    },
+    {
+      "source": "Trello Trigger",
+      "variants": [
+        "Trello 触发器"
+      ]
+    },
+    {
+      "source": "Twilio Trigger",
+      "variants": [
+        "特威利奥·特里格"
+      ]
+    },
+    {
+      "source": "Webex by Cisco",
+      "variants": [
+        "Cisco 的 Webex"
+      ]
+    },
+    {
+      "source": "Asana Trigger",
+      "variants": [
+        "Asana 触发器"
+      ]
+    },
+    {
+      "source": "Brevo Trigger",
+      "variants": [
+        "Brevo 触发器"
+      ]
+    },
+    {
+      "source": "Gmail Trigger",
+      "variants": [
+        "Gmail 触发器"
+      ]
+    },
+    {
+      "source": "Google Sheets",
+      "variants": [
+        "Google 表格",
+        "谷歌电子表格",
+        "谷歌表格"
+      ]
+    },
+    {
+      "source": "Google Slides",
+      "variants": [
+        "Google 幻灯片",
+        "谷歌幻灯片"
+      ]
+    },
+    {
+      "source": "Google Vertex",
+      "variants": [
+        "Google 顶点",
+        "谷歌顶点"
+      ]
+    },
+    {
+      "source": "Kafka Trigger",
+      "variants": [
+        "卡夫卡触发器"
+      ]
+    },
+    {
+      "source": "Mistral Cloud",
+      "variants": [
+        "密斯特拉尔",
+        "密斯特拉尔云"
+      ]
+    },
+    {
+      "source": "Moonshot Kimi",
+      "variants": [
+        "登月奇美"
+      ]
+    },
+    {
+      "source": "Phantombuster",
+      "variants": [
+        "幽灵破坏者"
+      ]
+    },
+    {
+      "source": "Redis Trigger",
+      "variants": [
+        "Redis 触发器"
+      ]
+    },
+    {
+      "source": "Slack Trigger",
+      "variants": [
+        "Slack触发器"
+      ]
+    },
+    {
+      "source": "Taiga Trigger",
+      "variants": [
+        "泰加触发器"
+      ]
+    },
+    {
+      "source": "Toggl Trigger",
+      "variants": [
+        "切换触发器"
+      ]
+    },
+    {
+      "source": "Wolfram|Alpha",
+      "variants": [
+        "沃尔夫拉姆|阿尔法"
+      ]
+    },
+    {
+      "source": "Wufoo Trigger",
+      "variants": [
+        "Wufoo 触发器"
+      ]
+    },
+    {
+      "source": "AMQP Trigger",
+      "variants": [
+        "AMQP 触发器"
+      ]
+    },
+    {
+      "source": "Cohere Model",
+      "variants": [
+        "Cohere 模型"
+      ]
+    },
+    {
+      "source": "Flow Trigger",
+      "variants": [
+        "Flow 触发器"
+      ]
+    },
+    {
+      "source": "Google Books",
+      "variants": [
+        "谷歌图书"
+      ]
+    },
+    {
+      "source": "Google Cloud",
+      "variants": [
+        "谷歌云"
+      ]
+    },
+    {
+      "source": "Google Drive",
+      "variants": [
+        "Google 云端硬盘",
+        "谷歌云端硬盘",
+        "谷歌硬盘"
+      ]
+    },
+    {
+      "source": "Google Tasks",
+      "variants": [
+        "Google 任务",
+        "谷歌任务"
+      ]
+    },
+    {
+      "source": "Hugging Face",
+      "variants": [
+        "拥抱面",
+        "贴面"
+      ]
+    },
+    {
+      "source": "Jira Trigger",
+      "variants": [
+        "Jira 触发器"
+      ]
+    },
+    {
+      "source": "Keap Trigger",
+      "variants": [
+        "Keap 触发器"
+      ]
+    },
+    {
+      "source": "MQTT Trigger",
+      "variants": [
+        "MQTT 触发器"
+      ]
+    },
+    {
+      "source": "Ollama Model",
+      "variants": [
+        "Ollama 模型"
+      ]
+    },
+    {
+      "source": "Wise Trigger",
+      "variants": [
+        "智者触发器"
+      ]
+    },
+    {
+      "source": "AMQP Sender",
+      "variants": [
+        "AMQP 发送器"
+      ]
+    },
+    {
+      "source": "Box Trigger",
+      "variants": [
+        "盒子触发器"
+      ]
+    },
+    {
+      "source": "Google Chat",
+      "variants": [
+        "谷歌聊天"
+      ]
+    },
+    {
+      "source": "Google Docs",
+      "variants": [
+        "Google 文档",
+        "谷歌文档"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "variants": [
+        "黑客新闻"
+      ]
+    },
+    {
+      "source": "Notion Labs",
+      "variants": [
+        "概念实验室"
+      ]
+    },
+    {
+      "source": "Philips Hue",
+      "variants": [
+        "飞利浦休"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Rename Keys",
+      "variants": [
+        "重命名密钥"
+      ]
+    },
+    {
+      "source": "SSE Trigger",
+      "variants": [
+        "SSE 触发器"
+      ]
+    },
+    {
+      "source": "Bannerbear",
+      "variants": [
+        "旗熊"
+      ]
+    },
+    {
+      "source": "Brandfetch",
+      "variants": [
+        "布兰德费奇"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Confluence",
+      "variants": [
+        "汇合点"
+      ]
+    },
+    {
+      "source": "Contentful",
+      "variants": [
+        "内容丰富"
+      ]
+    },
+    {
+      "source": "Databricks",
+      "variants": [
+        "数据砖"
+      ]
+    },
+    {
+      "source": "Help Scout",
+      "variants": [
+        "帮助 Scout",
+        "帮助侦察",
+        "帮助侦察员",
+        "帮助童子军"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Perplexity",
+      "variants": [
+        "困惑度"
+      ]
+    },
+    {
+      "source": "Quick Base",
+      "variants": [
+        "快速基础"
+      ]
+    },
+    {
+      "source": "QuickChart",
+      "variants": [
+        "快速图表"
+      ]
+    },
+    {
+      "source": "Tapfiliate",
+      "variants": [
+        "塔菲利亚特"
+      ]
+    },
+    {
+      "source": "Agile CRM",
+      "variants": [
+        "敏捷CRM"
+      ]
+    },
+    {
+      "source": "Anthropic",
+      "variants": [
+        "拟人"
+      ]
+    },
+    {
+      "source": "Autopilot",
+      "variants": [
+        "自动驾驶"
+      ]
+    },
+    {
+      "source": "Discourse",
+      "variants": [
+        "论述"
+      ]
+    },
+    {
+      "source": "HighLevel",
+      "variants": [
+        "高级别"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Microsoft",
+      "variants": [
+        "微软"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Pipedrive",
+      "variants": [
+        "管道传动"
+      ]
+    },
+    {
+      "source": "Snowflake",
+      "variants": [
+        "雪花"
+      ]
+    },
+    {
+      "source": "Storyblok",
+      "variants": [
+        "故事光"
+      ]
+    },
+    {
+      "source": "Wikipedia",
+      "variants": [
+        "维基百科"
+      ]
+    },
+    {
+      "source": "Affinity",
+      "variants": [
+        "亲和力"
+      ]
+    },
+    {
+      "source": "Currents",
+      "variants": [
+        "洋流"
+      ]
+    },
+    {
+      "source": "E2E Test",
+      "variants": [
+        "端对端测试"
+      ]
+    },
+    {
+      "source": "Facebook",
+      "variants": [
+        "脸书"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Intercom",
+      "variants": [
+        "对讲机"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Iterable",
+      "variants": [
+        "可迭代"
+      ]
+    },
+    {
+      "source": "Lemonade",
+      "variants": [
+        "柠檬水"
+      ]
+    },
+    {
+      "source": "LinkedIn",
+      "variants": [
+        "领英"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Mandrill",
+      "variants": [
+        "狒狒"
+      ]
+    },
+    {
+      "source": "Metabase",
+      "variants": [
+        "元数据库"
+      ]
+    },
+    {
+      "source": "MoonShot",
+      "variants": [
+        "登月奇美"
+      ]
+    },
+    {
+      "source": "Pinecone",
+      "variants": [
+        "松果"
+      ]
+    },
+    {
+      "source": "Pushover",
+      "variants": [
+        "Easyover"
+      ]
+    },
+    {
+      "source": "Raindrop",
+      "variants": [
+        "雨滴"
+      ]
+    },
+    {
+      "source": "Telegram",
+      "variants": [
+        "电报"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Baserow",
+      "variants": [
+        "底层"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Cockpit",
+      "variants": [
+        "驾驶舱"
+      ]
+    },
+    {
+      "source": "Discord",
+      "variants": [
+        "不和谐"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Harvest",
+      "variants": [
+        "收获"
+      ]
+    },
+    {
+      "source": "HubSpot",
+      "variants": [
+        "枢纽"
+      ]
+    },
+    {
+      "source": "Jenkins",
+      "variants": [
+        "詹金斯"
+      ]
+    },
+    {
+      "source": "Lemlist",
+      "variants": [
+        "莱姆利斯特"
+      ]
+    },
+    {
+      "source": "Pushcut",
+      "variants": [
+        "Pushcut式"
+      ]
+    },
+    {
+      "source": "Segment",
+      "variants": [
+        "细分"
+      ]
+    },
+    {
+      "source": "Stackby",
+      "variants": [
+        "斯塔克比"
+      ]
+    },
+    {
+      "source": "TheHive",
+      "variants": [
+        "蜂巢"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Twitter",
+      "variants": [
+        "推特"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "YouTube",
+      "variants": [
+        "油管"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Amazon",
+      "variants": [
+        "亚马逊"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Boxcar",
+      "variants": [
+        "货车"
+      ]
+    },
+    {
+      "source": "Bubble",
+      "variants": [
+        "气泡"
+      ]
+    },
+    {
+      "source": "Copper",
+      "variants": [
+        "铜"
+      ]
+    },
+    {
+      "source": "Cortex",
+      "variants": [
+        "皮层"
+      ]
+    },
+    {
+      "source": "Crypto",
+      "variants": [
+        "加密货币"
+      ]
+    },
+    {
+      "source": "Emelia",
+      "variants": [
+        "艾米莉亚",
+        "艾米莉亚·特里格"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Google",
+      "variants": [
+        "谷歌"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Hunter",
+      "variants": [
+        "猎人"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "variants": [
+        "矩阵"
+      ]
+    },
+    {
+      "source": "Medium",
+      "variants": [
+        "中"
+      ]
+    },
+    {
+      "source": "Mocean",
+      "variants": [
+        "莫恩"
+      ]
+    },
+    {
+      "source": "Notion",
+      "variants": [
+        "概念"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Ollama",
+      "variants": [
+        "奥利亚玛"
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "variants": [
+        "开放 AI",
+        "开放人工智能"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Strapi",
+      "variants": [
+        "斯特拉皮"
+      ]
+    },
+    {
+      "source": "Stripe",
+      "variants": [
+        "条纹"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Twilio",
+      "variants": [
+        "特威利奥"
+      ]
+    },
+    {
+      "source": "Zammad",
+      "variants": [
+        "扎马德"
+      ]
+    },
+    {
+      "source": "Apple",
+      "variants": [
+        "苹果"
+      ]
+    },
+    {
+      "source": "Asana",
+      "variants": [
+        "体式"
+      ]
+    },
+    {
+      "source": "Brevo",
+      "variants": [
+        "布雷沃"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Demio",
+      "variants": [
+        "德米奥"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Drift",
+      "variants": [
+        "漂移"
+      ]
+    },
+    {
+      "source": "Ghost",
+      "variants": [
+        "幽灵"
+      ]
+    },
+    {
+      "source": "Grist",
+      "variants": [
+        "麦芽"
+      ]
+    },
+    {
+      "source": "Kafka",
+      "variants": [
+        "卡夫卡"
+      ]
+    },
+    {
+      "source": "Orbit",
+      "variants": [
+        "轨道"
+      ]
+    },
+    {
+      "source": "Plivo",
+      "variants": [
+        "普利沃"
+      ]
+    },
+    {
+      "source": "Slack",
+      "variants": [
+        "松弛"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Taiga",
+      "variants": [
+        "大叶"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Twake",
+      "variants": [
+        "特韦克"
+      ]
+    },
+    {
+      "source": "Twist",
+      "variants": [
+        "扭转"
+      ]
+    },
+    {
+      "source": "Zulip",
+      "variants": [
+        "祖利普"
+      ]
+    },
+    {
+      "source": "seven",
+      "variants": [
+        "七"
+      ]
+    },
+    {
+      "source": "Coda",
+      "variants": [
+        "尾声"
+      ]
+    },
+    {
+      "source": "Flow",
+      "variants": [
+        "流程"
+      ]
+    },
+    {
+      "source": "Gong",
+      "variants": [
+        "锣"
+      ]
+    },
+    {
+      "source": "Line",
+      "variants": [
+        "线路"
+      ]
+    },
+    {
+      "source": "Oura",
+      "variants": [
+        "大浦"
+      ],
+      "ignoreCase": true
+    },
+    {
+      "source": "Wise",
+      "variants": [
+        "明智"
+      ]
+    },
+    {
+      "source": "Box",
+      "variants": [
+        "盒子"
+      ]
+    },
+    {
+      "source": "Git",
+      "variants": [
+        "吉特"
+      ]
+    },
+    {
+      "source": "S3",
+      "variants": [
+        "第三季"
+      ]
+    }
+  ]
+}

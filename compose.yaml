@@ -1,6 +1,6 @@
 services:
   n8n-zh:
-    image: ${N8N_ZH_IMAGE:-ghcr.io/marod1m/n8n-zh:2.50.12}
+    image: ${N8N_ZH_IMAGE:-ghcr.io/marod1m/n8n-zh:2.50.20}
     container_name: n8n-zh
     restart: unless-stopped
     ports:

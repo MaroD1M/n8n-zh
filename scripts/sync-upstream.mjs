@@ -46,6 +46,7 @@ function writeReport(manifest, config, stats, added) {
       `- 已翻译: ${stats.nodes.translated}`,
       `- 待翻译: ${stats.nodes.missing}`,
       `- 本次新增唯一英文原文: ${added.nodes}`,
+      `- 节点名称白名单: ${config.nodeWhitelist ? `${config.nodeWhitelist.length} 个` : '未设置（全部节点）'}`,
       '',
     );
   } else {
@@ -68,8 +69,8 @@ async function main() {
     const nodesCatalogs = await getNodesCatalogs(manifest);
     const eeNamesBase = collectEeNodeNames(nodesCatalogs.base.known);
     const eeNamesLangchain = collectEeNodeNames(nodesCatalogs.langchain.known);
-    const baseStrings = collectNodeStrings(nodesCatalogs.base.types, eeNamesBase);
-    const langchainStrings = collectNodeStrings(nodesCatalogs.langchain.types, eeNamesLangchain);
+    const baseStrings = collectNodeStrings(nodesCatalogs.base.types, eeNamesBase, config.nodeWhitelist);
+    const langchainStrings = collectNodeStrings(nodesCatalogs.langchain.types, eeNamesLangchain, config.nodeWhitelist);
     nodesCatalog = uniqueSorted([...baseStrings, ...langchainStrings].filter(shouldTranslate));
   }
 

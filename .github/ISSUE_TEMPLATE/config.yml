@@ -1,11 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 常见问题排查
-    url: https://github.com/MaroD1M/n8n-zh/blob/main/docs/TROUBLESHOOTING.md
-    about: 界面仍为英文、启动失败、Cookie 与升级白屏等问题
-  - name: 部署与运维
-    url: https://github.com/MaroD1M/n8n-zh/blob/main/docs/DEPLOY.md
-    about: Docker 部署、群晖和更新说明
+  - name: 使用说明
+    url: https://github.com/MaroD1M/n8n-zh#readme
+    about: 镜像信息、快速开始与翻译范围
   - name: 上游 n8n Issues
     url: https://github.com/n8n-io/n8n/issues
     about: 与汉化无关的上游功能或运行问题

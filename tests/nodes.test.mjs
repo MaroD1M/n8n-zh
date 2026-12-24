@@ -59,6 +59,14 @@ test('收集节点显示文案并跳过 EE 节点', () => {
   assert.equal(found.has('method'), false);
 });
 
+test('按节点名称白名单收集文案', () => {
+  const found = collectNodeStrings(nodes, new Set(), ['httpRequest']);
+  assert.equal(found.has('HTTP Request'), true);
+  assert.equal(found.has('Make an HTTP request'), true);
+  assert.equal(found.has('Evaluation'), false);
+  assert.equal(found.has('Dataset'), false);
+});
+
 test('只替换显示文案、不替换标识符 name 与 value', () => {
   const ee = new Set(['evaluation']);
   const copy = structuredClone(nodes);
@@ -70,6 +78,37 @@ test('只替换显示文案、不替换标识符 name 与 value', () => {
   assert.equal(copy[0].properties[0].options[0].name, '获取');
   assert.equal(copy[0].properties[0].options[0].value, 'GET');
   assert.equal(copy[0].properties[1].placeholder, 'https://example.com');
+  assert.equal(copy[1].displayName, 'Evaluation');
+  assert.equal(stats.replaced, 6);
+  assert.equal(stats.nodes, 1);
+});
+
+test('品牌节点显示名保留原文并恢复文案中的品牌名', () => {
+  const brandNodes = [
+    {
+      name: 'emelia',
+      displayName: 'Emelia',
+      description: 'Consume Emelia API',
+      properties: [{ displayName: 'Emelia API Key', name: 'apiKey', type: 'string' }],
+    },
+  ];
+  const brandTranslations = {
+    'Emelia': '艾米莉亚',
+    'Consume Emelia API': '调用 艾米莉亚 API',
+    'Emelia API Key': '艾米莉亚 API 密钥',
+  };
+  const copy = structuredClone(brandNodes);
+  const stats = localizeNodes(copy, brandTranslations);
+  assert.equal(copy[0].displayName, 'Emelia');
+  assert.equal(copy[0].description, '调用 Emelia API');
+  assert.equal(copy[0].properties[0].displayName, 'Emelia API 密钥');
+  assert.equal(stats.replaced, 2);
+});
+
+test('按节点名称白名单替换显示文案', () => {
+  const copy = structuredClone(nodes);
+  const stats = localizeNodes(copy, translations, new Set(['evaluation']), ['httpRequest']);
+  assert.equal(copy[0].displayName, 'HTTP 请求');
   assert.equal(copy[1].displayName, 'Evaluation');
   assert.equal(stats.replaced, 6);
   assert.equal(stats.nodes, 1);

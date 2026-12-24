@@ -1,3 +1,5 @@
+import { isGenericNodeName, restoreProtectedTerms } from './dnt.mjs';
+
 export const NODE_TRANSLATABLE_FIELDS = [
   'displayName',
   'description',
@@ -28,8 +30,9 @@ function isOptionNameObject(node) {
   return node && typeof node === 'object' && !Array.isArray(node) && 'value' in node && typeof node.name === 'string';
 }
 
-export function collectNodeStrings(nodes, eeNames = new Set()) {
+export function collectNodeStrings(nodes, eeNames = new Set(), whitelist = null) {
   const found = new Set();
+  const allowed = Array.isArray(whitelist) ? new Set(whitelist) : whitelist;
   const visit = (value) => {
     if (Array.isArray(value)) {
       for (const item of value) visit(item);
@@ -45,13 +48,17 @@ export function collectNodeStrings(nodes, eeNames = new Set()) {
     }
   };
   for (const node of nodes ?? []) {
-    if (node && typeof node === 'object' && eeNames.has(node.name)) continue;
+    if (node && typeof node === 'object') {
+      if (eeNames.has(node.name)) continue;
+      if (allowed && !allowed.has(node.name)) continue;
+    }
     visit(node);
   }
   return found;
 }
 
-export function localizeNodes(nodes, translations, eeNames = new Set()) {
+export function localizeNodes(nodes, translations, eeNames = new Set(), whitelist = null) {
+  const allowed = Array.isArray(whitelist) ? new Set(whitelist) : whitelist;
   const stats = { replaced: 0, nodes: 0 };
   const translate = (text) => {
     if (typeof text !== 'string') return text;
@@ -60,18 +67,22 @@ export function localizeNodes(nodes, translations, eeNames = new Set()) {
     stats.replaced += 1;
     return target;
   };
-  const visit = (value) => {
+  const visit = (value, nodeRoot = false) => {
     if (Array.isArray(value)) {
       for (const item of value) visit(item);
       return;
     }
     if (!value || typeof value !== 'object') return;
     if (isOptionNameObject(value)) {
-      value.name = translate(value.name);
+      value.name = restoreProtectedTerms(value.name, translate(value.name));
     }
     for (const [key, child] of Object.entries(value)) {
       if (NODE_TRANSLATABLE_FIELDS.includes(key) && typeof child === 'string') {
-        value[key] = translate(child);
+        if (nodeRoot && key === 'displayName' && typeof value.name === 'string' && !isGenericNodeName(value.name)) {
+          value[key] = child;
+        } else {
+          value[key] = restoreProtectedTerms(child, translate(child));
+        }
       } else {
         visit(child);
       }
@@ -80,8 +91,9 @@ export function localizeNodes(nodes, translations, eeNames = new Set()) {
   for (const node of nodes ?? []) {
     if (!node || typeof node !== 'object') continue;
     if (eeNames.has(node.name)) continue;
+    if (allowed && !allowed.has(node.name)) continue;
     stats.nodes += 1;
-    visit(node);
+    visit(node, true);
   }
   return stats;
 }

@@ -1,4 +1,5 @@
 {
-  "translationScope": "ui",
-  "includeNodeParams": false
+  "translationScope": "ui+nodes",
+  "includeNodeParams": true,
+  "nodeWhitelist": null
 }

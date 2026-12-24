@@ -10,7 +10,7 @@
   - <https://github.com/n8n-io/n8n/blob/master/LICENSE.md>
   - <https://github.com/n8n-io/n8n/blob/master/LICENSE_EE.md>
 
-本仓库自有的同步、翻译、校验、注入脚本以及原创文档使用 MIT License。翻译词典针对 n8n 界面文案编写，随构建产物分发时仍受上游许可与商标声明约束。
+本仓库自有的同步、翻译、校验、注入脚本使用 MIT License。翻译词典针对 n8n 界面文案编写，随构建产物分发时仍受上游许可与商标声明约束。
 
 ## 修改声明
 
@@ -30,10 +30,6 @@
 ## 第三方组件
 
 镜像基于官方 `ghcr.io/n8n-io/n8n` 镜像构建，并覆盖使用 npm 官方仓库发布的 `n8n-editor-ui`、`n8n-nodes-base`、`@n8n/n8n-nodes-langchain` 前端产物。第三方组件的许可归属其各自权利人，构建脚本会校验 npm 包的 `dist.integrity`（sha512）。
-
-## 文档翻译
-
-`docs/README_UPSTREAM_ZH.md` 是对 n8n 官方 README 的中文翻译，属于上游文档的衍生作品，不改变上游许可条款；原始英文与许可链接均保留。
 
 ## 商标
 

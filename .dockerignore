@@ -7,3 +7,13 @@ n8n_data
 .env
 *.tgz
 dist/
+.local-docs
+.github
+tests
+reports
+compose.yaml
+README.md
+.env*
+*.tar
+*.tar.gz
+*.tar.sha256

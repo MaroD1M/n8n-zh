@@ -16,7 +16,7 @@ async function main() {
   let nodes = { results: [] };
   if (config.includeNodeParams) {
     const nodesMemory = readLocaleFile('nodes.json', {});
-    nodes = await buildNodeParams({ manifest, outDir, nodesMemory });
+    nodes = await buildNodeParams({ manifest, outDir, nodesMemory, nodeWhitelist: config.nodeWhitelist });
   } else {
     removeDir(path.join(outDir, 'node-params'));
   }

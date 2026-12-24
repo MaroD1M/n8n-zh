@@ -75,7 +75,7 @@ export async function buildEditorUi({ manifest, outDir, uiMemory, keyOverrides, 
   };
 }
 
-export async function buildNodeParams({ manifest, outDir, nodesMemory }) {
+export async function buildNodeParams({ manifest, outDir, nodesMemory, nodeWhitelist = null }) {
   const packages = [
     { name: 'n8n-nodes-base', version: manifest.nodesBaseVersion, label: 'nodes-base', output: 'nodes-base.json' },
     { name: '@n8n/n8n-nodes-langchain', version: manifest.langchainVersion, label: 'langchain', output: 'langchain.json' },
@@ -97,7 +97,7 @@ export async function buildNodeParams({ manifest, outDir, nodesMemory }) {
     const known = readJson(knownPath);
     const eeNames = collectEeNodeNames(known);
     const beforeCount = types.length;
-    const stats = localizeNodes(types, nodesMemory, eeNames);
+    const stats = localizeNodes(types, nodesMemory, eeNames, nodeWhitelist);
     if (types.length !== beforeCount) throw new Error('节点类型条目数发生变化');
     const outputFile = path.join(targetDir, pkg.output);
     writeJsonAtomic(outputFile, types, false);

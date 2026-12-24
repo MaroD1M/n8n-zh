@@ -1,12 +1,14 @@
 # syntax=docker/dockerfile:1.7
-ARG BASE_IMAGE=ghcr.io/n8n-io/n8n:2.50.12
+ARG BASE_IMAGE=ghcr.io/n8n-io/n8n:2.50.20
 
 FROM ${BASE_IMAGE} AS base-ui
 RUN mkdir -p /tmp/export && cp -RL /usr/local/lib/node_modules/n8n/node_modules/n8n-editor-ui/dist /tmp/export/editor-ui-dist
 
 FROM node:24-bookworm-slim AS prepare
+ARG NPM_REGISTRY=https://registry.npmjs.org
+ENV NPM_REGISTRY=${NPM_REGISTRY}
 WORKDIR /src
-COPY package.json upstream.json ./
+COPY package.json upstream.json config.json ./
 COPY scripts ./scripts
 COPY catalog ./catalog
 COPY locales ./locales

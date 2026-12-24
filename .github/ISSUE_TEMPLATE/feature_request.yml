@@ -7,13 +7,13 @@ body:
     attributes:
       value: |
         > 请先搜索现有 Issue，并移除截图或日志中的密钥、密码、Token、服务器地址、个人隐私等敏感信息。
-        > 本项目主要覆盖界面文案汉化，不修改后端功能；相关上游功能建议请优先提交到上游项目。
+        > 本项目主要覆盖界面与节点文案汉化，不修改后端功能；相关上游功能建议请优先提交到上游项目。
   - type: input
     id: version
     attributes:
       label: 当前版本
       description: n8n 版本、镜像标签或 commit
-      placeholder: 2.50.12 / 镜像标签 / commit
+      placeholder: 2.50.20 / 镜像标签 / commit
     validations:
       required: false
   - type: textarea
